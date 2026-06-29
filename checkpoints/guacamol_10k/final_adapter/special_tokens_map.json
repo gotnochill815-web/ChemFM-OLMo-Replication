@@ -1,0 +1,34 @@
+{
+  "additional_special_tokens": [
+    "<pstart>",
+    "<molstart>",
+    "<smolstart>",
+    "<mmolstart>",
+    "<rstart>",
+    "<prostart>",
+    "<mrstart>",
+    "<srstart>",
+    "<emask>",
+    "<rmask>",
+    "<->>",
+    "<eos>",
+    "<qed>",
+    "<logp>",
+    "<TPSA>",
+    "<SAS>"
+  ],
+  "eos_token": {
+    "content": "<|endoftext|>",
+    "lstrip": false,
+    "normalized": false,
+    "rstrip": false,
+    "single_word": false
+  },
+  "pad_token": {
+    "content": "<|padding|>",
+    "lstrip": false,
+    "normalized": false,
+    "rstrip": false,
+    "single_word": false
+  }
+}

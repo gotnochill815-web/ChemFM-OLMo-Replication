@@ -1,0 +1,36 @@
+args: !!python/object/apply:types.SimpleNamespace
+  state:
+    data_dir: /content/drive/MyDrive/ChemFM_OLMo_Replication/training
+    dataset: guacamol_100k
+    generation_config_path: null
+    generation_output_path: null
+    gradient_accumulation_steps: 16
+    has_scaffold: false
+    learning_rate: 0.0002
+    logging_steps: 10
+    lora: true
+    lora_alpha_ratio: 1.0
+    lora_dropout: 0.1
+    lora_rank: 4
+    lora_target_modules: null
+    lr_scheduler_type: cosine
+    max_grad_norm: 1.0
+    min_learning_rate: 2.0e-05
+    model_path: null
+    molecule_target_aug_prob: 0.0
+    num_train_epochs: 5
+    num_workers: 4
+    output_dir: /content/drive/MyDrive/ChemFM_OLMo_Replication/checkpoints/guacamol_100k
+    per_device_eval_batch_size: 2
+    per_device_train_batch_size: 2
+    precision: bf16-mixed
+    pretrain_model: harindhar10/OLMo-7B-fsdp-Pubchem-2.5M-1epochs-eos
+    save_steps: 500
+    scaffold_aug_prob: 0.0
+    source_max_len: 512
+    string_template_path: /content/drive/MyDrive/ChemFM_OLMo_Replication/source_code/string_template.json
+    target_max_len: 512
+    tokenizer_path: /content/drive/MyDrive/ChemFM_OLMo_Replication/training/tokenizer
+    trust_remote_code: false
+    warmup_ratio: 0.03
+    weight_decay: 0.01
